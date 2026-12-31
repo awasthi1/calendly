@@ -1,0 +1,1 @@
+npx prisma generate: for genrating models for our node project folder to use them like query structure
